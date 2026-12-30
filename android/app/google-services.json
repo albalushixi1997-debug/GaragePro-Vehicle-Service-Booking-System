@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "227066005468",
+    "project_id": "garagepro-43f85",
+    "storage_bucket": "garagepro-43f85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227066005468:android:37607ce4b9d8ddd3ab7119",
+        "android_client_info": {
+          "package_name": "com.garagepro.garagepro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAMYaEb5VoBGT7h7wR4gnTF8XH-xcgIIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
